@@ -1,10 +1,7 @@
-<ul>
-  <li>Write The Signs
-    <ul>
-      <li>Basics</li>
-      <li>Configuration Saving</li>
-      <li>Prop-Groups-XML-layout</li>
-      <li>Workflow</li>
-    </ul>
-</li>
-</ul>
+* Write The Signs
+    - [Basics](../Basics)
+    - [Configuration Saving](Mod-Resources-Configuration-Saving)
+    - [Workflow](Mod-Resources-Workflow)
+    - XML data
+        - Text Spot
+             - [Element `AnimationSettings`](../Text-Spot-XML;Element-AnimationSettings)
