@@ -15,7 +15,7 @@
 | `parameterIdx`                            |integer `0` to `10`| Used to get parameterized text and image from prop layouts instances. |
 | `fixedText`                               |free text| The text to display if `textContent` is `Fixed` |
 | `spriteName`                              |free text| The name of the sprite that shall be show when `textContent` is `GameSprite`|
-|
+
 # Text tags (`fixedText`, `suffix` and `prefix` attributes)
 
 Use this tags to have special features enabled: 

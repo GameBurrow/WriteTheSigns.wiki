@@ -3,4 +3,4 @@ The *Text Spot descriptor XML* (`<textDescriptor>` when used as child in context
 * When editing a [Prop Layout](Prop-Layout)
 * When editing a [Vehicle Layout](Vehicle-Layout)
 
-As XML, it can appear also in XMLs as part of exported [Building Layouts](Building-Layout) and [Road Corner Layouts](Road-Corner-Layout), as well in the exported XMLs from features above.
+As XML, it can appear also in XMLs as part of exported [Building Layouts](Building-Layout), [Segment Placing Layouts](Segment-Layout) and [Road Corner Layouts](Road-Corner-Layout), as well in the exported XMLs from features above.
