@@ -1,1 +1,1 @@
-Welcome to the WriteTheSigns wiki!
+Write The Signs is a mod designed to extend how the props are used in game, giving them some text effects.

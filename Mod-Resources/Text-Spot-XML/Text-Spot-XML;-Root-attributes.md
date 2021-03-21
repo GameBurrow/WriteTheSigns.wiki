@@ -1,5 +1,3 @@
-Root attributes (at `<textDescriptor>`)
-
 | **Field**                                 |**Valid values**| **Description** |
 |:------------------------------------------|:-------:|-----------------|
 | `saveName`                                |free text| The name used for display on lib dropdown if in a lib context, or the display name on tab at tabstrip|
