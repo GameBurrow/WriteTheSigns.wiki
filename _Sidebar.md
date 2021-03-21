@@ -19,8 +19,8 @@
     - [Road Corner Instance Layouts](Road-Corner-Instance-Layout)
 - Side features
     - [Fonts](WTS-Fonts)
-    - [Images](WTS-Images)
-    - [Libraries](WTS-Libraries)
-    - [Abbreviations](WTS-Abbreviations)
-    - [Qualifier Extraction](WTS-Qualifier-Extraction)
+    - [Images](WTS-Images) (Soon)
+    - [Libraries](WTS-Libraries) (Soon)
+    - [Abbreviations](WTS-Abbreviations) (Soon)
+    - [Qualifier Extraction](WTS-Qualifier-Extraction) (Soon)
 
