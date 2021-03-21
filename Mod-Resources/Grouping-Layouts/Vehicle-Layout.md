@@ -13,7 +13,7 @@ This element, as being an array, can be repeated once per index.
 # Elements `textDescriptor`
 See [Text Spot XML](Text-Spot-XML) section. It can repeat multiple times, each one will become at least one text source in game, depending of their settings.
 
-# Elements `position`, `rotation` and `scale`
+# Elements `position` and `rotation`
 
 All them are `Vector3` instances, so them have attributes `x`, `y` and `z` that represents:
 
@@ -25,7 +25,6 @@ All them are `Vector3` instances, so them have attributes `x`, `y` and `z` that 
     * `x` is the axis **front/behind**, so rotates in cycle **Up/Left/Down/Right**
     * `y` is the axis **up/down**, so rotates in cycle **Back/Left/Front/Right** (Paralel to the ground - most used)
     * `z` is the axis **left/right**, so rotates in cycle **Back/Down/Front/Up** 
-* `scale`: unused in vehicles. See the [Text Spot XML](Text-Spot-XML) settings for scaling the text entries.
 
 # Exportable vehcile descriptor file
 
@@ -33,4 +32,4 @@ It's a special container that can contains many vehicle descriptors. It was desi
 
 They must be named as `WTS_DefaultVehiclesConfig.xml` in the asset workshop folder on stage to be submitted.
 
-It have only one element type: `<vehicleDescriptor>`, that is actually a *Vehicle layout XML* as described above. The file can have more than one `vehicleDescriptor` tag per `vehicleAssetName`.
+It have only one element type: `<vehicleDescriptor>`, that is actually a *Vehicle layout XML* as described above. The file can have more than one `<vehicleDescriptor>` tag.

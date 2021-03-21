@@ -3,12 +3,6 @@
     - [Configuration Saving](Configuration-Saving)
     - [Workflow](Workflow)
     - [Mod Integrations](Mod-Integrations)
-    - Text grouping layouts
-        - [Prop Layout](Prop-Layout)
-        - [Vehicle Layouts](Vehicle-Layout)
-        - [Building Layouts](Building-Layout)
-        - [Segment Layouts](Segment-Layout)
-        - [Road Corner Layouts](Road-Corner-Layout)
     - [Text Spot XML](Text-Spot-XML)
         - [Attributes](Text-Spot-XML;-Root-attributes)
         - [`<AnimationSettings>`](Text-Spot-XML;-Element-AnimationSettings)
@@ -17,7 +11,14 @@
         - [`<MultiItemSettings>`](Text-Spot-XML;-Element-MultiItemSettings)
         - [`<PlacingSettings>`](Text-Spot-XML;-Element-PlacingSettings)
         - [`textContent` by layout type](Text-Spot-XML;-Text-Content-by-layout-type)
+    - Text grouping layouts
+        - [Prop Layouts](Prop-Layout)
+        - [Vehicle Layouts](Vehicle-Layout)
+        - [Building Instance Layouts](Building-Instance-Layout)
+        - [Segment Instance Layouts](Segment-Instance-Layout)
+        - [Road Corner Instance Layouts](Road-Corner-Instance-Layout)
     - Side features
         - [Fonts](WTS-Fonts)
         - [Images](WTS-Images)
+        - [Libraries](WTS-Libraries)
 
