@@ -4,13 +4,13 @@ The *Building Instance Layouts* describes how the new props or prop layouts will
 | **Field**                                 |**Valid values**| **Description** |
 |:------------------------------------------|:-------:|-----------------|
 |`saveName`|free text| The name of the layout. Must be unique if in a [Library](WTS-Libraries), but may repeat in a building (not recommended).|
-|`showIfNoLine`|`true`<br>`false`|If true, will hide if there are no lines available in the platforms listed in `platformOrder` array (see below).|
-|`arrayRepeatTimes`|positive integer|Indicates how many times this prop/prop layout will be repeated, using as reference the gap described in `arrayRepeatOffset` element (see below).|
-|`coloringMode`|`ByPlatform`<br>`Fixed`<br>`ByDistrict`<br>`FromBuilding`| Indicates the source of the color for this prop/prop layout. See table below.|
-|`useFixedIfMultiline`|`true`<br>`false`|If true, will use the default color from prop/prop layout instead of the first line in the platforms list.|
 |`propLayoutName`|[Prop layout's `saveName` value](Prop-Layout)|The prop layout to be used.|
 |`simplePropName`|prop internal name| The simple prop to be used. Ignored if `propLayoutName` is set.|
 |`subBuildingIdxPivotReference`|integer between `-1` and the last subbuilding index available in building| The pivot reference subbuilding to be used as center reference of the prop/layout. `-1` means the main building reference will be used|
+|`coloringMode`|`ByPlatform`<br>`Fixed`<br>`ByDistrict`<br>`FromBuilding`| Indicates the source of the color for this prop/prop layout. See table below.|
+|`useFixedIfMultiline`|`true`<br>`false`|If true, will use the default color from prop/prop layout instead of the first line in the platforms list.|
+|`showIfNoLine`|`true`<br>`false`|If true, will hide if there are no lines available in the platforms listed in `platformOrder` array (see below).|
+|`arrayRepeatTimes`|positive integer|Indicates how many times this prop/prop layout will be repeated, using as reference the gap described in `arrayRepeatOffset` element (see below).|
 
 # Elements `position`, `scale` and `rotation`
 
@@ -44,3 +44,19 @@ It's a `Vector3` field that describe the distance between copied instances of th
 
 # Notes
 When accounting any coordinates relative from building, think all them as if you looking from the main entrance of the asset (the side marked with a arrow at the asset editor, the side from the road if placed there).
+
+# Exportable Group Descriptor for Buildings
+To send the layouts to the Steam Workshop along the building, you can configure the file `WTS_DefaultBuildingsConfig.xml` in the root level of the asset folder to send to workshop.
+There are a button in UI to create it locally, but you will need to copy it manually when staging to upload, since the game won't do that automatically.
+
+The root tag must be `<buildingConfig>`, and inherits all attributes/elements listed above. 
+
+## Elements `localLayout`
+Each element `localLayout` will represent a `propLayout` in the XML, to instance it in the subscriber's game.
+
+### Attribute `key`
+It will be the same of the `saveName` from the prop layout. Must be unique across all `localLayout` elements.
+
+### SubElement `Value`
+It's a [Prop layout descriptor](Prop-Layout) XML.
+

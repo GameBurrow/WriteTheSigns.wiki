@@ -1,4 +1,4 @@
-*Props layouts* are the base of most of features from Write The Signs. All other layouts (but [Vehicles Layouts](Vehicle-Layout), it doesn't have props) are composed by a group of *props layouts* and *regular props* roughly saying.
+*Props layouts* are the base of most of features from Write The Signs. All other layouts are composed by a group of *props layouts* and *regular props* roughly saying, except [Vehicles Layouts](Vehicle-Layout), once vehicles don't have props.
 
 # Common Attributes
 | **Field**                                 |**Valid values**| **Description** |
