@@ -1,7 +1,7 @@
 
 # Community submittion
 
-Here you can find a list of community made Write The Signs configurations. To submit your configuration, create pull request to this wiki or open up issue!
+Here you can find a list of community made Write The Signs configurations. To submit your configuration create an issue to request your addition!
 
 ## Vehicles
 
