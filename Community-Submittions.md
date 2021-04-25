@@ -5,7 +5,7 @@ Here you can find a list of community made Write The Signs configurations. To su
 
 ## Vehicles
 
-### Front destination displays for various workshop Buses, Trolley's & Trams
+### Front destination displays for various workshop Buses, Trolleys & Trams
 
 > Focusing mostly on EU buses like MAN, MB, Solaris, Scania, VDL. Vehicles are being added on the run as I use them myself. I was a bit lazy and only added destination displays to the front of the vehicles, not to the sides and back as that would have taken way too long.
 
