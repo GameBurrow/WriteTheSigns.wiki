@@ -23,4 +23,5 @@
     - [Libraries](WTS-Libraries) (Soon)
     - [Abbreviations](WTS-Abbreviations) (Soon)
     - [Qualifier Extraction](WTS-Qualifier-Extraction) (Soon)
+- [Community Submittions](Community-Submittions)
 
