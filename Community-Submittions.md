@@ -1,4 +1,3 @@
-[[_TOC_]]
 
 # Community submittion
 
